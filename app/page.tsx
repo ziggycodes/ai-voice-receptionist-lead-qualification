@@ -1,0 +1,2 @@
+import LeadForm from "@/components/LeadForm";
+export default function Home() { return (<main className="max-w-xl mx-auto p-6"><h1 className="text-2xl font-bold mb-2">AI Voice Receptionist</h1><p className="text-slate-600 mb-6">Tell us what you need and our AI receptionist will note it down for the team.</p><LeadForm /><p className="mt-4 text-sm"><a className="underline" href="/admin">Admin dashboard</a></p></main>); }
